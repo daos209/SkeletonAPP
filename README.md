@@ -25,3 +25,10 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+## Dependabot
+
+- **Configuración:** [`.github/dependabot.yml`](.github/dependabot.yml)
+- **Alerts / updates:** [Dependabot](https://github.com/daos209/SkeletonAPP/security/dependabot)
+
+Las actualizaciones y correcciones de seguridad se revisan en PRs; **no hay merge automático**.
